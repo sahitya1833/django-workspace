@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+{% include 'header.html' %}
+<div align="center">
+    <h1> Test List</h1>
+
+</div>
+
+<table border="1%" width="100%">
+    <tr>
+        <th> Id</th>
+        <th> First Name</th>
+        <th> Last Name</th>
+        <th> Email</th>
+        <th> Password</th>
+    </tr>
+    {% for 1 in list %}
+    <tr align="center">
+        <td>{{ 1.id}}</td>
+        <td>{{1.first_name}}</td>
+        <td>{{1.last_name}}</td>
+        <td>{{1.email}}</td>
+        <td>{{1.password}}</td>
+    </tr>
+    {% endfor %}
+</table>
+</body>
+</html>
